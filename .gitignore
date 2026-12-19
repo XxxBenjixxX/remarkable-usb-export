@@ -1,0 +1,28 @@
+# Private exports and any contents extracted into this checkout
+*.zip
+*.part
+rm_export_*/
+*.rmdoc
+*.rm
+*.pdf
+*.epub
+*.metadata
+*.content
+PDF/
+Native/
+Manifest.json
+Index.csv
+Report.txt
+
+# Local development
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
